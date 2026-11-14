@@ -55,6 +55,9 @@ BuildRequires:	systemd-rpm-macros
 Requires:	dbus-broker >= 16
 %if %{with compat32}
 BuildRequires:	libc6
+# clang -m32 links i386 compiler-rt from this sysroot. Without it,
+# meson reports that the compiler cannot compile programs.
+BuildRequires:	cross-i686-openmandriva-linux-gnu-clang
 %endif
 
 %description
