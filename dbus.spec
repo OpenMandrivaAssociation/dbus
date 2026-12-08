@@ -21,7 +21,7 @@
 
 Summary:	D-Bus message bus
 Name:		dbus
-Version:	1.16.4
+Version:	1.16.6
 Release:	1
 License:	GPLv2+ or AFL
 Group:		System/Servers
